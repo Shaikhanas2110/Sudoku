@@ -10,8 +10,6 @@ class ProfileState extends ChangeNotifier {
   int gamesWon;
 
 
-
-
   final Map<Difficulty, int> completedByDifficulty;
 
 
