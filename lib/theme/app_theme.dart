@@ -58,5 +58,4 @@ ThemeData buildAppDarkTheme() {
     ),
     splashFactory: InkRipple.splashFactory,
   );
-
 }
