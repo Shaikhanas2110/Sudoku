@@ -1,5 +1,6 @@
 import 'dart:math';
 
+
 class SudokuLogic {
   static final Random _rand = Random();
 
